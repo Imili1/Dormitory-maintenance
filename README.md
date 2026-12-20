@@ -7,7 +7,7 @@ initial report through technician assignment and resolution.
 
 [`dormitory_maintenance.sql`](dormitory_maintenance.sql) contains the
 database setup, fictional sample data, and demonstration queries.
-- `verify_database.sql` checks the table list, the completed repair,
+`verify_database.sql` checks the table list, the completed repair,
   and the performance index.
 
 ## How to run
